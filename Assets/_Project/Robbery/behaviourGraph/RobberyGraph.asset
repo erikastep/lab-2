@@ -743,8 +743,8 @@ MonoBehaviour:
         m_Children:
         - rid: 1899694465156121169
         - rid: 1899694465156121170
-        - rid: 1899694465156121171
         - rid: 1899694465156121172
+        - rid: 1899694465156121171
         m_RegisteredObservers: []
     - rid: 1899694465156121164
       type: {class: ConditionalGuardModifier, ns: Unity.Behavior, asm: Unity.Behavior}
@@ -3353,7 +3353,7 @@ MonoBehaviour:
     - rid: 1899694444738773882
       type: {class: ActionNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
-        Position: {x: 1087.5887, y: 456.97513}
+        Position: {x: 1420, y: 456.97513}
         ID:
           m_Value0: 1316416328119474670
           m_Value1: 6299498963170418018
@@ -3379,7 +3379,7 @@ MonoBehaviour:
     - rid: 1899694444738773883
       type: {class: SetValueNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
-        Position: {x: 1085.6771, y: 559.6744}
+        Position: {x: 1418, y: 559.6744}
         ID:
           m_Value0: 13339989988501932266
           m_Value1: 4586814132292364707
@@ -3445,7 +3445,7 @@ MonoBehaviour:
     - rid: 1899694444738773886
       type: {class: ActionNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
-        Position: {x: 1085.2588, y: 650.47345}
+        Position: {x: 1418, y: 650.47345}
         ID:
           m_Value0: 11506881749174353436
           m_Value1: 18066346180027214652
