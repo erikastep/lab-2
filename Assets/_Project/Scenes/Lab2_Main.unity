@@ -2162,6 +2162,37 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.0064977496, y: 1.5458359, z: 0.37225854}
   m_Center: {x: 0.000000021437996, y: 0.7729179, z: -0.000000020702434}
+--- !u!1 &337506687
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 337506688}
+  m_Layer: 0
+  m_Name: PatrolPoint3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &337506688
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 337506687}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -4, y: 0, z: -10}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 628364881}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &350893318
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4620,6 +4651,10 @@ Transform:
   - {fileID: 2066638314}
   - {fileID: 526746775}
   - {fileID: 943603051}
+  - {fileID: 884698336}
+  - {fileID: 1059318423}
+  - {fileID: 337506688}
+  - {fileID: 2028690269}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &638364045
@@ -6166,6 +6201,37 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 847572614}
   m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &884698335
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 884698336}
+  m_Layer: 0
+  m_Name: PatrolPoint1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &884698336
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 884698335}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -10, y: 0, z: 8}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 628364881}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &892237099
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7764,6 +7830,37 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: beb235ea8a070464bb7569a619499ae7, type: 3}
   m_PrefabInstance: {fileID: 1059186299}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1059318422
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1059318423}
+  m_Layer: 0
+  m_Name: PatrolPoint2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1059318423
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1059318422}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -12, y: 0, z: -2}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 628364881}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1069415089
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9114,7 +9211,7 @@ GameObject:
   - component: {fileID: 1304771938}
   - component: {fileID: 1304771937}
   - component: {fileID: 1304771936}
-  - component: {fileID: 1304771935}
+  - component: {fileID: 1304771940}
   m_Layer: 0
   m_Name: Police
   m_TagString: Untagged
@@ -9122,25 +9219,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1304771935
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1304771934}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: febf20b6915c34b8c96d29a4091222e5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Lab2.Gabriele::Lab2.PoliceController
-  guardPoint: {fileID: 2066638314}
-  awayPoints:
-  - {fileID: 526746775}
-  - {fileID: 943603051}
-  guardTime: 3
-  waitAwayTime: 5
-  walkSpeed: 2.5
 --- !u!195 &1304771936
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -9235,6 +9313,86 @@ Transform:
   - {fileID: 1605715374}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1304771940
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1304771934}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0038c16c34866b4f9e25c9c0dc0f7e6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Behavior::Unity.Behavior.BehaviorGraphAgent
+  m_Graph: {fileID: -5717115170612627090, guid: d843b6d2ec61045a1b6d132d2eb1f4ce, type: 2}
+  m_BlackboardVariableOverridesList:
+  - rid: 8862257314260844658
+  - rid: 8862257314260844659
+  - rid: 8862257314260844660
+  - rid: 8862257314260844661
+  - rid: 8862257314260844662
+  - rid: 8862257314260844663
+  m_OriginalGraph: {fileID: -5717115170612627090, guid: d843b6d2ec61045a1b6d132d2eb1f4ce, type: 2}
+  m_IsInitialised: 0
+  m_IsStarted: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: 8862257314260844658
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 1
+          m_Value1: 0
+        Name: Self
+        m_Value: {fileID: 1304771934}
+    - rid: 8862257314260844659
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 5503480997267017265
+          m_Value1: 12190220909239185327
+        Name: Thief
+        m_Value: {fileID: 1864964777}
+    - rid: 8862257314260844660
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 468702193251033142
+          m_Value1: 11272617152035955245
+        Name: Refuge1
+        m_Value: {fileID: 167752078}
+    - rid: 8862257314260844661
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 15480326502789121218
+          m_Value1: 10904545225784534261
+        Name: Refuge2
+        m_Value: {fileID: 32939380}
+    - rid: 8862257314260844662
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 17888045102863899288
+          m_Value1: 16522364753918571516
+        Name: Refuge3
+        m_Value: {fileID: 847572614}
+    - rid: 8862257314260844663
+      type: {class: 'BlackboardVariable`1[[System.Collections.Generic.List`1[[UnityEngine.GameObject, UnityEngine.CoreModule]], mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 2247525007916612984
+          m_Value1: 8481539845040688214
+        Name: PatrolPoints
+        m_Value:
+        - {fileID: 2066638313}
+        - {fileID: 884698335}
+        - {fileID: 1059318422}
+        - {fileID: 337506687}
+        - {fileID: 943603050}
+        - {fileID: 2028690268}
 --- !u!1001 &1307034203
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -15282,6 +15440,37 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.029196277, y: 1.670499, z: 0.3597253}
   m_Center: {x: 0, y: 0.8352495, z: 0}
+--- !u!1 &2028690268
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2028690269}
+  m_Layer: 0
+  m_Name: PatrolPoint4
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2028690269
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2028690268}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 10, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 628364881}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2035645590
 GameObject:
   m_ObjectHideFlags: 0
