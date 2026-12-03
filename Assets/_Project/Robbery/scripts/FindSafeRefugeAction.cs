@@ -1,0 +1,57 @@
+using System;
+using Unity.Behavior;
+using UnityEngine;
+using UnityEngine.AI;
+using Unity.Properties;
+using Action = Unity.Behavior.Action;
+
+// Picks the refuge with the shortest walking path for the thief,
+// skipping refuges the police can reach first. Falls back to the plain nearest.
+[Serializable, GeneratePropertyBag]
+[NodeDescription(name: "Find Safe Refuge", story: "[Self] picks a refuge safe from [Police] as [NearestRefuge]", category: "Lab2", id: "KEEP-THE-GENERATED-ID")]
+public partial class FindSafeRefugeAction : Action
+{
+    [SerializeReference] public BlackboardVariable<GameObject> Self;
+    [SerializeReference] public BlackboardVariable<GameObject> Police;
+    [SerializeReference] public BlackboardVariable<GameObject> Refuge1;
+    [SerializeReference] public BlackboardVariable<GameObject> Refuge2;
+    [SerializeReference] public BlackboardVariable<GameObject> Refuge3;
+    [SerializeReference] public BlackboardVariable<GameObject> NearestRefuge;
+
+    protected override Status OnStart()
+    {
+        GameObject[] refuges = { Refuge1.Value, Refuge2.Value, Refuge3.Value };
+        GameObject best = null, nearest = null;
+        float bestDist = float.MaxValue, nearestDist = float.MaxValue;
+
+        foreach (GameObject refuge in refuges)
+        {
+            if (refuge == null) continue;
+
+            float thiefDist = PathLength(Self.Value.transform.position, refuge.transform.position);
+            if (thiefDist < nearestDist) { nearestDist = thiefDist; nearest = refuge; }
+
+            // Skip refuges the police would reach before the thief
+            if (Police.Value != null &&
+                PathLength(Police.Value.transform.position, refuge.transform.position) < thiefDist)
+                continue;
+
+            if (thiefDist < bestDist) { bestDist = thiefDist; best = refuge; }
+        }
+
+        NearestRefuge.Value = best != null ? best : nearest;
+        return Status.Success;
+    }
+
+    // Same idea as FindNearestRefugeAction: walking distance along the NavMesh
+    private static float PathLength(Vector3 from, Vector3 to)
+    {
+        NavMeshPath path = new NavMeshPath();
+        if (!NavMesh.CalculatePath(from, to, NavMesh.AllAreas, path)) return float.MaxValue;
+
+        float length = 0f;
+        for (int i = 1; i < path.corners.Length; i++)
+            length += Vector3.Distance(path.corners[i - 1], path.corners[i]);
+        return length;
+    }
+}
