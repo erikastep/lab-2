@@ -18,6 +18,8 @@ public partial class PickWanderPointAction : Action
     {
         if (Agent.Value == null) return Status.Failure;
         Vector3 origin = Agent.Value.transform.position;
+        // Start from the closest NavMesh point, so paths work from anywhere (e.g. inside the cottage).
+        if (NavMesh.SamplePosition(origin, out NavMeshHit start, 2f, NavMesh.AllAreas)) origin = start.position;
         var path = new NavMeshPath();
 
         // Try a few random spots; keep the first one the agent can fully reach.
