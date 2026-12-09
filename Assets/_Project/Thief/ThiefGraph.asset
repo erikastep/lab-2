@@ -246,7 +246,7 @@ MonoBehaviour:
         Name: RunSpeed
         IsExposed: 1
         m_IsShared: 0
-        m_Value: 4
+        m_Value: 5.5
     - rid: 3903936550873334280
       type: {class: 'TypedVariableModel`1[[System.Single, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
       data:
@@ -1186,7 +1186,7 @@ MonoBehaviour:
           m_Value0: 335901256682740948
           m_Value1: 14892950142468957177
         Name: RunSpeed
-        m_Value: 4
+        m_Value: 5.5
     - rid: 107317893334303271
       type: {class: 'TypedVariableModel`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
       data:
@@ -1286,7 +1286,7 @@ MonoBehaviour:
         Name: RunSpeed
         IsExposed: 1
         m_IsShared: 0
-        m_Value: 4
+        m_Value: 5.5
     - rid: 107317893636030829
       type: {class: SetValueNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
@@ -1642,7 +1642,7 @@ MonoBehaviour:
           m_Value0: 7213664823294448886
           m_Value1: 9208645252155798624
         Name: RunSpeed
-        m_Value: 4
+        m_Value: 5.5
     - rid: 107317901612286151
       type: {class: 'TypedVariableModel`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
       data:
@@ -2426,7 +2426,7 @@ MonoBehaviour:
         Name: RunSpeed
         IsExposed: 1
         m_IsShared: 0
-        m_Value: 4
+        m_Value: 5.5
     - rid: 107318043807056114
       type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
@@ -4036,7 +4036,7 @@ MonoBehaviour:
           m_Value0: 15594112201883374964
           m_Value1: 4835472063016713610
         Name: RunSpeed
-        m_Value: 4
+        m_Value: 5.5
     - rid: 107317913593578057
       type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
@@ -6270,7 +6270,7 @@ MonoBehaviour:
           m_Value0: 15594112201883374964
           m_Value1: 4835472063016713610
         Name: RunSpeed
-        m_Value: 4
+        m_Value: 5.5
     - rid: 3903936550873334301
       type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
