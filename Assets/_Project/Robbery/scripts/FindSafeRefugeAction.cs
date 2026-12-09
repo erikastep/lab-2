@@ -6,7 +6,7 @@ using Unity.Properties;
 using Action = Unity.Behavior.Action;
 
 // Picks the refuge with the shortest walking path for the thief,
-// skipping refuges the police can reach first. Falls back to the plain nearest.
+// skipping refuges the police can reach first. Falls back to the one farthest from the police.
 [Serializable, GeneratePropertyBag]
 [NodeDescription(name: "Find Safe Refuge", story: "[Self] picks a refuge safe from [Police] as [NearestRefuge]", category: "Lab2", id: "5d8c2f7a1b4e4c9aa3f6e0b7d2c41e58")]
 public partial class FindSafeRefugeAction : Action
@@ -21,25 +21,24 @@ public partial class FindSafeRefugeAction : Action
     protected override Status OnStart()
     {
         GameObject[] refuges = { Refuge1.Value, Refuge2.Value, Refuge3.Value };
-        GameObject best = null, nearest = null;
-        float bestDist = float.MaxValue, nearestDist = float.MaxValue;
+        GameObject best = null, fallback = null;
+        float bestDist = float.MaxValue, fallbackDist = -1f;
 
         foreach (GameObject refuge in refuges)
         {
             if (refuge == null) continue;
 
             float thiefDist = PathLength(Self.Value.transform.position, refuge.transform.position);
-            if (thiefDist < nearestDist) { nearestDist = thiefDist; nearest = refuge; }
+            float policeDist = Police.Value != null ? PathLength(Police.Value.transform.position, refuge.transform.position) : float.MaxValue;
+            if (policeDist > fallbackDist) { fallbackDist = policeDist; fallback = refuge; }
 
             // Skip refuges the police would reach before the thief
-            if (Police.Value != null &&
-                PathLength(Police.Value.transform.position, refuge.transform.position) < thiefDist)
-                continue;
+            if (policeDist < thiefDist) continue;
 
             if (thiefDist < bestDist) { bestDist = thiefDist; best = refuge; }
         }
 
-        NearestRefuge.Value = best != null ? best : nearest;
+        NearestRefuge.Value = best != null ? best : fallback;
         return Status.Success;
     }
 
