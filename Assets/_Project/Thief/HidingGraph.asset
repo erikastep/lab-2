@@ -193,8 +193,8 @@ MonoBehaviour:
     RuntimeTypeString: FindSafeRefugeAction, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
       PublicKeyToken=null
     RuntimeTypeID:
-      m_Value0: 11592511731691216910
-      m_Value1: 237
+      m_Value0: 11118347459991931997
+      m_Value1: 6349728933946128035
     Variables:
     - Name: Self
       Type:
@@ -260,8 +260,8 @@ MonoBehaviour:
           m_SerializableType: FindSafeRefugeAction, Assembly-CSharp, Version=0.0.0.0,
             Culture=neutral, PublicKeyToken=null
         NodeTypeID:
-          m_Value0: 11592511731691216910
-          m_Value1: 237
+          m_Value0: 11118347459991931997
+          m_Value1: 6349728933946128035
         m_FieldValues:
         - rid: 1899694489241649639
         - rid: 1899694489241649640

@@ -3549,37 +3549,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.029196259, y: 1.2528529, z: 0.35972518}
   m_Center: {x: 0, y: 0.62642646, z: 0}
---- !u!1 &526746774
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 526746775}
-  m_Layer: 0
-  m_Name: PoliceAwayPoint1
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &526746775
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 526746774}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 2, y: 0, z: -12}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 628364881}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &533390164
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4649,7 +4618,6 @@ Transform:
   m_Children:
   - {fileID: 1792892268}
   - {fileID: 2066638314}
-  - {fileID: 526746775}
   - {fileID: 943603051}
   - {fileID: 884698336}
   - {fileID: 1059318423}
@@ -6717,7 +6685,7 @@ GameObject:
   m_Component:
   - component: {fileID: 943603051}
   m_Layer: 0
-  m_Name: PoliceAwayPoint2
+  m_Name: PatrolPoint6
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -15500,7 +15468,7 @@ Transform:
   m_GameObject: {fileID: 2035645590}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -10, y: 0.15, z: -2}
+  m_LocalPosition: {x: 6, y: 0.15, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -15775,7 +15743,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2066638314}
   m_Layer: 0
-  m_Name: PoliceGuardPoint
+  m_Name: PatrolPoint5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

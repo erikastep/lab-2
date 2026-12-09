@@ -4,9 +4,9 @@ using UnityEngine;
 // Pick a test case in the Inspector, then press Play.
 public class TestSetup : MonoBehaviour
 {
-    public enum Scenario { Key, ToolOnly, DoorOpen, NoResources }
+    public enum Scenario { Both, Key, ToolOnly, DoorOpen, NoResources }
 
-    public Scenario scenario = Scenario.Key;
+    public Scenario scenario = Scenario.Both;
     public GameObject key;
     public GameObject tool;
     public GameObject doorBlocker;
@@ -14,8 +14,8 @@ public class TestSetup : MonoBehaviour
 
     void Awake()
     {
-        if (key != null) key.SetActive(scenario == Scenario.Key);
-        if (tool != null) tool.SetActive(scenario == Scenario.ToolOnly);
+        if (key != null) key.SetActive(scenario == Scenario.Key || scenario == Scenario.Both);
+        if (tool != null) tool.SetActive(scenario == Scenario.ToolOnly || scenario == Scenario.Both);
         if (doorBlocker != null) doorBlocker.SetActive(scenario != Scenario.DoorOpen);
     }
 

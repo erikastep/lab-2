@@ -8,7 +8,7 @@ using Action = Unity.Behavior.Action;
 // Picks the refuge with the shortest walking path for the thief,
 // skipping refuges the police can reach first. Falls back to the plain nearest.
 [Serializable, GeneratePropertyBag]
-[NodeDescription(name: "Find Safe Refuge", story: "[Self] picks a refuge safe from [Police] as [NearestRefuge]", category: "Lab2", id: "KEEP-THE-GENERATED-ID")]
+[NodeDescription(name: "Find Safe Refuge", story: "[Self] picks a refuge safe from [Police] as [NearestRefuge]", category: "Lab2", id: "5d8c2f7a1b4e4c9aa3f6e0b7d2c41e58")]
 public partial class FindSafeRefugeAction : Action
 {
     [SerializeReference] public BlackboardVariable<GameObject> Self;
@@ -43,7 +43,7 @@ public partial class FindSafeRefugeAction : Action
         return Status.Success;
     }
 
-    // Same idea as FindNearestRefugeAction: walking distance along the NavMesh
+    // Walking distance along the NavMesh
     private static float PathLength(Vector3 from, Vector3 to)
     {
         NavMeshPath path = new NavMeshPath();
