@@ -5,8 +5,7 @@ using UnityEngine;
 using UnityEngine.AI;
 using Action = Unity.Behavior.Action;
 
-// Runs away while the police is close: keeps heading to the reachable spot farthest from it,
-// and finishes once the police is 1.5 x Distance away. Finishes at once if the police isn't close.
+// Runs away while the police is within Distance; done once it is 1.5 x Distance away.
 [Serializable, GeneratePropertyBag]
 [NodeDescription(name: "Flee", story: "[Agent] flees from [Police] at [Speed] while within [Distance]", category: "Lab2", id: "6f1d2c8e4b7a4e05a9c3d8e2f0b51c77")]
 public partial class FleeAction : Action
@@ -45,7 +44,7 @@ public partial class FleeAction : Action
 
     float PoliceDistance() => Vector3.Distance(Agent.Value.transform.position, Police.Value.transform.position);
 
-    // Try 12 directions and go to the reachable spot farthest from the police, so corners lose.
+    // Try 12 directions and go to the reachable spot farthest from the police.
     void PickSpot()
     {
         nextPick = Time.time + 0.5f;
