@@ -7120,6 +7120,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Lab2.Gabriele::Lab2.TestSetup
   scenario: 0
+  randomRuns: 1
   key: {fileID: 2035645590}
   tool: {fileID: 1338838619}
   doorBlocker: {fileID: 896732758}

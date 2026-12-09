@@ -58,7 +58,8 @@ public partial class FleeAction : Action
         {
             Vector3 candidate = origin + Quaternion.Euler(0f, i * 30f, 0f) * Vector3.forward * Distance.Value * 1.5f;
             if (!NavMesh.SamplePosition(candidate, out NavMeshHit hit, 2f, NavMesh.AllAreas)) continue;
-            if (!NavMesh.CalculatePath(origin, hit.position, NavMesh.AllAreas, path) || path.status != NavMeshPathStatus.PathComplete) continue;
+            if (!NavMesh.CalculatePath(origin, hit.position, NavMesh.AllAreas, path)) continue;
+            if (path.status != NavMeshPathStatus.PathComplete) continue;
 
             float distance = Vector3.Distance(hit.position, police);
             if (distance > best) { best = distance; target = hit.position; }

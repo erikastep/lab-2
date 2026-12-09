@@ -29,7 +29,9 @@ public partial class FindSafeRefugeAction : Action
             if (refuge == null) continue;
 
             float thiefDist = PathLength(Self.Value.transform.position, refuge.transform.position);
-            float policeDist = Police.Value != null ? PathLength(Police.Value.transform.position, refuge.transform.position) : float.MaxValue;
+            float policeDist = Police.Value != null
+                ? PathLength(Police.Value.transform.position, refuge.transform.position)
+                : float.MaxValue;
             if (policeDist > fallbackDist) { fallbackDist = policeDist; fallback = refuge; }
 
             // Skip refuges the police would reach before the thief
