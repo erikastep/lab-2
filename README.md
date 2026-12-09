@@ -13,7 +13,7 @@ Packages: Behavior, AI Navigation
 | --- | --- | --- |
 | `Thief/` | Thief FSM (Wander, Robbery, Hiding, Hidden), police distance condition | Erika |
 | `Robbery/` | Robbery graph and `OpenDoor` node | Bianca |
-| `Police/` | Police script, `FindNearestRefuge`, test setup | Gabrielė |
+| `Police/` | Police graph (Patrol, Chase, Guard Refuge), its nodes, test setup | Gabrielė |
 | `Shared/` | Scene objects, materials, models | Gabrielė |
 | `Scenes/` | Main scene | Erika |
 
@@ -21,4 +21,3 @@ All folders are in `Assets/_Project/`.
 
 ## Workflow
 - Don't push to `main` directly. Make a branch (e.g. `bianca-robbery`), push it and open a pull request.
-- Work in your own test scene, so we don't get merge conflicts in the main scene.
