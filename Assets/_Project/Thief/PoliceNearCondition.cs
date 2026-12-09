@@ -3,7 +3,7 @@ using Unity.Behavior;
 using Unity.Properties;
 using UnityEngine;
 
-// True when the police is within Distance of the target (the treasure), e.g. it came back.
+// True when the police is within Distance of Target (the treasure, the thief or a refuge).
 [Serializable, GeneratePropertyBag]
 [Condition(name: "Police Near", story: "[Police] is within [Distance] of [Target]", category: "Lab2", id: "3e9d4b1a7c2f4a8e9b6d0c5f1a2e7b34")]
 public partial class PoliceNearCondition : Condition

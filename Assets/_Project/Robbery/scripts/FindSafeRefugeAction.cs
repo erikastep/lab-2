@@ -5,8 +5,7 @@ using UnityEngine.AI;
 using Unity.Properties;
 using Action = Unity.Behavior.Action;
 
-// Picks the refuge with the shortest walking path for the thief,
-// skipping refuges the police can reach first. Falls back to the one farthest from the police.
+// Picks the nearest refuge the police can't reach first (else the one farthest from the police).
 [Serializable, GeneratePropertyBag]
 [NodeDescription(name: "Find Safe Refuge", story: "[Self] picks a refuge safe from [Police] as [NearestRefuge]", category: "Lab2", id: "5d8c2f7a1b4e4c9aa3f6e0b7d2c41e58")]
 public partial class FindSafeRefugeAction : Action
@@ -29,7 +28,9 @@ public partial class FindSafeRefugeAction : Action
             if (refuge == null) continue;
 
             float thiefDist = PathLength(Self.Value.transform.position, refuge.transform.position);
-            float policeDist = Police.Value != null ? PathLength(Police.Value.transform.position, refuge.transform.position) : float.MaxValue;
+            float policeDist = Police.Value != null
+                ? PathLength(Police.Value.transform.position, refuge.transform.position)
+                : float.MaxValue;
             if (policeDist > fallbackDist) { fallbackDist = policeDist; fallback = refuge; }
 
             // Skip refuges the police would reach before the thief
