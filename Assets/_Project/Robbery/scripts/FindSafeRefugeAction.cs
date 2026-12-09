@@ -43,7 +43,7 @@ public partial class FindSafeRefugeAction : Action
         return Status.Success;
     }
 
-    // Same idea as FindNearestRefugeAction: walking distance along the NavMesh
+    // Walking distance along the NavMesh
     private static float PathLength(Vector3 from, Vector3 to)
     {
         NavMeshPath path = new NavMeshPath();
